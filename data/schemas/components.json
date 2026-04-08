@@ -1,0 +1,28 @@
+{
+  "uuid": "string",
+  "product_id": "number",
+  "parent_component_id": "number | null",
+
+  "name": "string",
+  "type": "string",
+
+  "quantity": "number | null",
+  "uom": "string | null",
+
+  "weight_kg": "number | null",
+
+  "carbon_factor": "number | null",
+  "virgin_emission_factor": "number | null",
+  "recycling_emission_factor": "number | null",
+  "refurbish_emission_factor": "number | null",
+
+  "reusability_score": "number | null",
+  "recyclability_score": "number | null",
+  "repairability_score": "number | null",
+
+  "material_recovery_routes": ["string"],
+
+  "recommended_action": "string | null",
+
+  "created_at": "timestamp"
+}

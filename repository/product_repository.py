@@ -1,0 +1,2 @@
+from repository.json_product_repository import JsonProductRepository as ProductRepository
+

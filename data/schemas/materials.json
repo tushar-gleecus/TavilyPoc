@@ -1,0 +1,12 @@
+{
+  "component_id": "number",
+
+  "material_id": "string",
+  "material_name": "string",
+  "material_code": "string | null",
+  "material_category": "string | null",
+
+  "fraction_weight": "number | null",
+
+  "created_at": "timestamp"
+}

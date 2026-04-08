@@ -1,0 +1,71 @@
+{
+  "uuid": "string",
+  "status": "string",
+  "type": "string",
+  "name": "string",
+  "category": "string",
+  "sub_category": "string",
+  "brand": "string",
+
+  "manufacturer": {
+    "oem": "string",
+    "origin": "string",
+    "facility": "string | null"
+  },
+
+  "upc": "string",
+  "variant": "string | null",
+  "model_number": "string | null",
+  "serial_number": "string | null",
+  "model_year": "number | null",
+
+  "weight_lb": "number | null",
+  "weight_kg": "number | null",
+  "dimensions_inches": "string | null",
+
+  "repairability_score": "number | null",
+  "disassembly_complexity": "string | null",
+  "average_life_span_years": "number | null",
+  "energy_efficiency_rating": "string | null",
+
+  "authorized_needed": "boolean | null",
+  "special_handling_required": "boolean | null",
+  "contains_user_data": "boolean | null",
+  "mandatory_data_wipe_needed": "boolean | null",
+
+  "required_certifications": ["string"],
+
+  "market_value": {
+    "refurbished_market_value": "number | null",
+    "total_parts_value": "number | null",
+    "total_recycling_value": "number | null",
+    "current_market_value": "number | null",
+    "market_demand": "string | null",
+    "avg_sale_time": "number | null",
+    "disposal_cost": "number | null",
+    "location_context": "string | null",
+    "net_parts_harvest_value": "number | null",
+    "valuation_timestamp": "string | null"
+  },
+
+  "market_value_avgs": {
+    "avg_baseline_cost": "number | null",
+    "avg_scrap_net_cost": "number | null",
+    "avg_harvest_net_cost": "number | null",
+    "avg_refurbish_net_cost": "number | null",
+    "avg_diverted_scrap_weight": "number | null",
+    "avg_diverted_harvest_weight": "number | null",
+    "avg_diverted_refurbish_weight": "number | null",
+    "avg_material_weight_recovered": "number | null"
+  },
+
+  "hazardous_materials": ["string"],
+
+  "additional_data": {
+    "source": "string",
+    "notes": "string"
+  },
+
+  "created_at": "timestamp",
+  "updated_at": "timestamp"
+}

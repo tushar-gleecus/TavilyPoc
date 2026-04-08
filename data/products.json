@@ -1,0 +1,109 @@
+{
+  "123456789012": {
+    "upc": "123456789012",
+    "product_name": "Wireless Mouse",
+    "brand": "LogiTech",
+    "model": "M185",
+    "category": "Computer Accessories",
+    "description": "Compact wireless optical mouse",
+    "weight": "75g",
+    "material": null
+  },
+  "999888777666": {
+    "upc": "999888777666",
+    "product_name": "Wireless Mouse",
+    "brand": "LogiTech",
+    "model": "M185",
+    "category": "Computer Accessories",
+    "description": "Compact wireless optical mouse",
+    "weight": "75g",
+    "material": null
+  },
+  "111222333444": {
+    "upc": "111222333444",
+    "product_name": "Wireless Mouse",
+    "brand": "LogiTech",
+    "model": "M185",
+    "category": "Computer Accessories",
+    "description": "Compact wireless optical mouse",
+    "weight": "75g",
+    "material": null
+  },
+  "555666777888": {
+    "upc": "555666777888",
+    "product_name": "Wireless Mouse",
+    "brand": "Sony",
+    "model": "WH-1000XM5",
+    "category": "Computer Accessories",
+    "description": "Compact wireless optical mouse",
+    "weight": "75g",
+    "material": null
+  },
+  "909090909090": {
+    "upc": "909090909090",
+    "product_name": "Wireless Mouse",
+    "brand": "LogiTech",
+    "model": "M185",
+    "category": "Computer Accessories",
+    "description": "Compact wireless optical mouse",
+    "weight": "75g",
+    "material": "plastic"
+  },
+  "012345678901": {
+    "upc": "012345678901",
+    "product_name": "Microwave Oven",
+    "brand": "Test Brand",
+    "model": "2424234324",
+    "category": null,
+    "description": null,
+    "weight": null,
+    "material": null
+  },
+  "22345678907": {
+    "upc": "22345678907",
+    "product_name": null,
+    "brand": "BrandN",
+    "model": null,
+    "category": null,
+    "description": null,
+    "weight": null,
+    "material": null
+  },
+  "6921815612345": {
+    "upc": "6921815612345",
+    "product_name": "OnePlus 11R",
+    "brand": "OnePlus",
+    "model": "CPH2487",
+    "model_number": "CPH2487",
+    "category": "Electronics",
+    "description": "POC enrichment test",
+    "weight": null,
+    "material": "glass front, glass back, plastic frame",
+    "weight_kg": null,
+    "weight_lb": null,
+    "dimensions_inches": null,
+    "hazardous_materials": null
+  },
+  "884116412345": {
+    "upc": "884116412345",
+    "product_name": "Dell XPS 13 9310",
+    "brand": "Dell",
+    "model": "XPS9310",
+    "model_number": "XPS9310",
+    "category": "Electronics",
+    "description": "Laptop enrichment test case",
+    "weight": null,
+    "material": null,
+    "weight_kg": "1.20",
+    "weight_lb": "2.64",
+    "dimensions_inches": "11.64x7.82x0.58",
+    "hazardous_materials": [
+      "Lead",
+      "Mercury",
+      "PBB",
+      "PBDE",
+      "Hexavalent Chromium",
+      "Cadmium"
+    ]
+  }
+}
